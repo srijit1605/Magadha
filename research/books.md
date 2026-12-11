@@ -1,0 +1,22 @@
+kathasaritsagar - Somdev Bhatt
+mudrarakshash - Vishakhdatta
+
+matsya puran
+vishnu puran 
+Vayu puran
+Brahmanda puran
+
+
+parishishtaparvan - Hemchandra
+
+dipavamsa
+mahavamsa
+mahavamsa tika
+mahabodhivamsa
+
+Hathigumpha Inscription of Kharavela
+
+Anabasis of Alexander - Arrian
+Life of Alexander - Plutarch
+HIstorical Library - Diodorus Siculus
+Justin's epitome

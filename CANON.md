@@ -26,10 +26,39 @@ Systems, ambition, consolidation, institutional change, ideology. Events should 
 - **Sthulabhadra:** Shaktar’s son; Rakshasa’s Jain council thread.
 
 ## Book I
-Current outline: Sections 1–36 plus epilogue. Section 12 is the Nanda council. Section 24 has the Varsha–Byadi conversation integrated. Details not transcribed here remain open—use the latest outline as authority.
+Current accepted outline: Sections 1–38 in `books/book_1_sandhyatara/outline.md`.
+
+High-level accepted arc:
+- Opening at Shringverpur (333 BCE): Indradatta/Vararuchi/Byadi travel with the Kamboja horse trader.
+- Ayodhya succession: Mahapadma dies; Panduka self-crowns as Dhana Nanda and grants Vararuchi’s guru-dakshina request.
+- Indradatta is killed by corrupt guards; this catalyzes Vararuchi–Byadi entry into court service.
+- Vatsa monastery/temple investigations create the Sugrib–Shambhu intelligence thread and anti-corruption crackdown.
+- Nanda council/state-resource arc expands (Kiri Buru iron diversion, Kalinga campaign, Hiranyagupta’s rise).
+- Fish-smile/harem-security episode triggers rumor politics around Vararuchi and his staged execution/escape.
+- Vatsa riot and Kaivarta’s suppression radicalize public opinion and military morale (Yuyutsu thread).
+- Kalinga hostage diplomacy, Hiranyagupta rescue fallout, and Vararuchi’s final rupture from court culminate in his departure after family tragedy.
+
+Notes:
+- Earlier references to “Sections 1–36” are superseded.
+- Use the section numbering in `books/book_1_sandhyatara/outline.md` as source of truth.
 
 ## Book II — Chandrodaya
-Prologue: Shaktar meets Vishnugupta Chanak outside Pataliputra. Chanakya visits Varsha’s ashram. Chandragupta’s parentage reveal later. Durdhara chooses Chandragupta after Sarvarthasiddhi’s defeat and chariot offer. Epilogue: Vararuchi completes Panini’s rules with sutras. Ptolemy/Nearchus viewpoints and a Kamboja horse-trader are possibilities, not canon. Bindusara/Ashoka arcs are not established.
+Canon-locked beats (from `books/book_2_chandrodaya/outline.md`):
+- Prologue: Shaktar meets Vishnugupta Chanak outside Pataliputra (thorn/root motif).
+- Chanakya visits Varsha’s ashram.
+- Chandragupta’s parentage is revealed as Mahapadma’s bastard.
+- Sarvarthasiddhi is defeated; chariot offer; Durdhara chooses Chandragupta.
+- Chanakya evolves toward an Arthashastra statesman.
+- Rakshasa/Sthulabhadra Jain-council thread remains active.
+- Epilogue: Vararuchi completes Panini’s rules with sutras.
+
+Working structure now present in file:
+- Act I (Conspiracy), Act II (Catastrophe), Act III (Harvest), plus interlude and epilogue.
+- Treat chapter-level details as current working plan unless moved into canon by explicit decision.
+
+Still non-canon/optional:
+- Ptolemy/Nearchus viewpoint framing and Kamboja trader perspective in Book II.
+- Bindusara and Ashoka arcs (not established yet).
 
 ## Economy references
 - Magadhan/Gangetic silver: karshapana; story slang may be `tangka`.
@@ -46,4 +75,4 @@ Prologue: Shaktar meets Vishnugupta Chanak outside Pataliputra. Chanakya visits 
 - Gandhari: Dhaka Bengali.
 
 ## Open
-Import exact Section 1–36 beats from the latest outline. Track historical vs fictional details in research notes.
+Keep extracting finer-grain beats from Book I Sections 1–38 into scene sheets as drafting progresses. Track historical vs fictional details in research notes.

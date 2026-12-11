@@ -7,5 +7,5 @@
 - Gandhari: Dhaka Bengali.
 
 ## Naming
-Greek-facing: Alexandros, Darius, Porus, Ombhis, Agrammes, Sandrocottus.
-Indian-facing: Sekandar, Dara, Puru/Parvateshwar, Ambhi, Dhana Nanda/Augrasena, Chandragupta.
+Greek-facing: Alexandros, Darius, Porus, Ombhis, Agrammes, Sandrocottus, Astes, Sangaeus, Peucelaotis.
+Indian-facing: Sekandar, Dara, Puru/Parvateshwar, Ambhi, Dhana Nanda/Augrasena, Chandragupta, Hasti, Sanjay, Pushkalavati.
