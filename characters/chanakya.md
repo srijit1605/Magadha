@@ -5,4 +5,7 @@
 - Arc: system-breaking strategist evolves toward Arthashastra statesman.
 
 ## Open questions
-Record chronology, plans, and relationships from Book II outline.
+- Record chronology, plans, and relationships from Book II outline.
+
+## Historicity
+- Type: Historical.

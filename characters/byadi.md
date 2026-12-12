@@ -6,4 +6,7 @@
 - His action/accusation following Indradatta’s death contributes to Shaktar becoming vulnerable to Dhana Nanda.
 
 ## Open questions
-Confirm exact motive, culpability, and sequence from the latest outline.
+- Confirm exact motive, culpability, and sequence from the latest outline.
+
+## Historicity
+- Type: Historical.

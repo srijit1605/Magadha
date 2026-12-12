@@ -6,3 +6,7 @@
 ## Open questions
 - Determine necessity before drafting direct scenes.
 
+Alexander's one eyed general. 
+
+## Historicity
+- Type: Historical.

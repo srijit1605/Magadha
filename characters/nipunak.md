@@ -10,3 +10,6 @@
 ## Open questions
 - Long-term loyalty under changing court factions.
 
+## Historicity
+- Type: Fictional.
+- Notes: Fictional character, borrowed from Mudrarakshash.

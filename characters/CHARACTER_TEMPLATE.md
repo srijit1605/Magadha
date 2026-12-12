@@ -1,32 +1,13 @@
 # Character Name
 
-## Identity
-- Name / aliases:
-- Origin / social position:
-- Language / dialect:
+- Status:
 - Role:
-
-## Story function
-- Want:
-- Fear:
-- Belief:
-- Misunderstanding:
-
-## Relationships
-- Allies:
-- Rivals:
-- Family:
-
-## Arc
-- Starting state:
-- Turning points:
-- Ending state:
-
-## Canon facts
--
+- Canon facts:
+	- 
 
 ## Open questions
--
+- 
 
-## Sources
--
+## Historicity
+- Type: Historical / Semi-historical / Fictional / Possibly fictional
+- Notes: Source tradition, adaptation notes, and certainty level.

@@ -5,3 +5,5 @@
 ## Open questions
 - Whether this character enters in later Book II/III political coalitions.
 
+## Historicity
+- Type: Semi-historical.

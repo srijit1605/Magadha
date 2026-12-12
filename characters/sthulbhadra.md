@@ -9,3 +9,5 @@
 ## Open questions
 - How directly he interacts with Rakshasa/Chanakya-era institutions in Book II draft evolution.
 
+## Historicity
+- Type: Historical.

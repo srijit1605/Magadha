@@ -10,3 +10,5 @@
 ## Open questions
 - Extent of autonomous administrative network beyond religious legitimacy.
 
+## Historicity
+- Type: Semi-historical.

@@ -10,3 +10,5 @@
 ## Open questions
 - Whether Bandhu re-enters political narrative in Book II.
 
+## Historicity
+- Type: Semi-historical.

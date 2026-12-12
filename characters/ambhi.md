@@ -11,3 +11,5 @@
 ## Open questions
 - Long-term alignment with Magadha after Book I endpoint.
 
+## Historicity
+- Type: Historical.

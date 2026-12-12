@@ -7,3 +7,6 @@
 
 ## Open questions
 - Whether he appears directly or remains lineage influence.
+
+## Historicity
+- Type: Historical.

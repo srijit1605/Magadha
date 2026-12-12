@@ -8,4 +8,7 @@
 - Book II epilogue: completes Panini’s rules with sutras.
 
 ## Open questions
-Add scene-by-scene arc and motivations from the latest outline.
+- Add scene-by-scene arc and motivations from the latest outline.
+
+## Historicity
+- Type: Historical.

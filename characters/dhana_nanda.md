@@ -5,4 +5,7 @@
 - Consolidates power and uses punishment/political pressure.
 
 ## Open questions
-Add timeline, scenes, family dynamics, and decisions from latest outline.
+- Add timeline, scenes, family dynamics, and decisions from latest outline.
+
+## Historicity
+- Type: Historical.

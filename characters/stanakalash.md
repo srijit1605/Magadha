@@ -8,3 +8,6 @@
 ## Open questions
 - Depth of independent motive vs pure proxy behavior.
 
+## Historicity
+- Type: Fictional.
+- Notes: Fictional character, borrowed from Mudrarakshash.

@@ -5,4 +5,8 @@
 - Is a Bharadwaj Brahmin of Shunga clan. Bears the name Shaungiputra.
 
 ## Open questions
-Add recruitment, network, methods, and timeline.
+- Add recruitment, network, methods, and timeline.
+
+## Historicity
+- Type: Fictional.
+- Notes: Fictional character invented for the duology.

@@ -6,3 +6,5 @@
 ## Open questions
 - Trigger point for introduction if Book II timeline expands westward.
 
+## Historicity
+- Type: Historical.

@@ -10,3 +10,6 @@
 ## Open questions
 - Define function before scene insertion.
 
+## Historicity
+- Type: Fictional.
+- Notes: Fictional character, borrowed from Mudrarakshash.

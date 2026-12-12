@@ -10,3 +10,6 @@
 ## Open questions
 - Whether he acts alone or via larger merchant-political coalition.
 
+## Historicity
+- Type: Fictional.
+- Notes: Literary fictional character. Borrowed from Kathasaritsagar. Name changed from Hiranyagupta to avoid confusion with the namesake nanda prince.

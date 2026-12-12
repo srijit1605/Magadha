@@ -11,3 +11,6 @@
 ## Open questions
 - None major for Book I endpoint (fate fixed).
 
+## Historicity
+- Type: Fictional.
+- Notes: Fictional character invented for the duology.

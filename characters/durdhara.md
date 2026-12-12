@@ -4,4 +4,7 @@
 - Book II: chooses Chandragupta after Sarvarthasiddhi is defeated and offers the chariot.
 
 ## Open questions
-Add agency, motivation, relationships, and full arc.
+- Add agency, motivation, relationships, and full arc.
+
+## Historicity
+- Type: Historical.

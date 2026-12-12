@@ -10,3 +10,5 @@
 ## Open questions
 - Survival/disappearance handling into Book II endgame.
 
+## Historicity
+- Type: Semi-historical.

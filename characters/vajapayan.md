@@ -8,3 +8,5 @@
 ## Open questions
 - On-page introduction timing and scope if expanded beyond recollection.
 
+## Historicity
+- Type: Historical.

@@ -9,3 +9,5 @@
 ## Open questions
 - Book II handling of Pandugati succession crisis branch (already in working outline).
 
+## Historicity
+- Type: Semi-historical.

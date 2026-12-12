@@ -10,3 +10,6 @@
 ## Open questions
 - Assign role and affiliations when first used in section drafts.
 
+## Historicity
+- Type: Fictional.
+- Notes: Fictional character, borrowed from Mudrarakshash.

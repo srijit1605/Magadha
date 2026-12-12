@@ -10,3 +10,5 @@
 ## Open questions
 - Final handling of his memory in Yuyutsu/Kaivarta arcs.
 
+## Historicity
+- Type: Semi-historical.

@@ -9,3 +9,6 @@
 ## Open questions
 - None major; continuity role is fixed.
 
+## Historicity
+- Type: Fictional.
+- Notes: Fictional character, borrowed from Kathasaritsagar.

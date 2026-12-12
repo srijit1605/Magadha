@@ -9,3 +9,5 @@
 ## Open questions
 - Final extent of on-page portrayal vs reported-offstage presence.
 
+## Historicity
+- Type: Historical.

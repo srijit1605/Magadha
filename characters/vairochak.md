@@ -6,3 +6,5 @@
 ## Open questions
 - No explicit outline actions/events assigned yet.
 
+## Historicity
+- Type: Semi-historical.

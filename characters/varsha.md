@@ -11,3 +11,5 @@
 ## Open questions
 - How much institutional continuity survives in ashram after transfers/exits.
 
+## Historicity
+- Type: Semi-historical.

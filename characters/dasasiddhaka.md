@@ -9,3 +9,5 @@
 ## Open questions
 - Operational role in core court decisions vs symbolic/fear-based presence.
 
+## Historicity
+- Type: Semi-historical.

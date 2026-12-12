@@ -6,4 +6,7 @@
 - Father of Sthulabhadra.
 
 ## Open questions
-Populate timeline, alliances, and Vishakha relationship from the current outline.
+- Populate timeline, alliances, and Vishakha relationship from the current outline.
+
+## Historicity
+- Type: Historical.

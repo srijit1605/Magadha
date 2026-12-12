@@ -9,3 +9,5 @@
 ## Open questions
 - Independent strategic capacity separate from Rashtrapala’s direction.
 
+## Historicity
+- Type: Semi-historical.

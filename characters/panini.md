@@ -9,3 +9,5 @@
 ## Open questions
 - Direct on-page appearance timing in mainline narrative.
 
+## Historicity
+- Type: Historical.

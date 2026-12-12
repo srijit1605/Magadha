@@ -5,3 +5,5 @@
 ## Open questions
 - Clarify whether this is a court, military, or local figure in future drafts.
 
+## Historicity
+- Type: Historical.

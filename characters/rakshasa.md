@@ -6,4 +6,8 @@
 - Book II Jain council thread with Sthulabhadra (Shaktar’s son).
 
 ## Open questions
-Add full arc and evolution of loyalty.
+- Add full arc and evolution of loyalty.
+
+## Historicity
+- Type: Possibly fictional.
+- Notes: Possibly Fictional character, borrowed from Mudrarakshash.

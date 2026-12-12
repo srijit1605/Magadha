@@ -9,3 +9,6 @@
 ## Open questions
 - Additional pedagogic/political role before departure.
 
+## Historicity
+- Type: Fictional.
+- Notes: Fictional character, borrowed from Kathasaritsagar.

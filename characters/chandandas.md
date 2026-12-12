@@ -9,3 +9,6 @@
 ## Open questions
 - Political loyalty: pragmatic merchant survival vs factional alignment.
 
+## Historicity
+- Type: Fictional.
+- Notes: Fictional character, borrowed from Mudrarakshash.

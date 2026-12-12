@@ -10,3 +10,6 @@
 ## Open questions
 - Final allegiance stability between Sugrib network and independent survival logic.
 
+## Historicity
+- Type: Fictional.
+- Notes: Fictional character invented for the duology.

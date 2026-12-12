@@ -11,3 +11,6 @@
 ## Open questions
 - None for Book I core arc (death event is fixed continuity anchor).
 
+## Historicity
+- Type: Fictional.
+- Notes: Fictional character, borrowed from Kathasaritsagar.

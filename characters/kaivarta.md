@@ -11,3 +11,5 @@
 ## Open questions
 - Long-term strategic loyalty when Nanda political center destabilizes.
 
+## Historicity
+- Type: Semi-historical.

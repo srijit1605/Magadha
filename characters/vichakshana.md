@@ -12,3 +12,6 @@
 ## Open questions
 - Survival/position after security purges.
 
+## Historicity
+- Type: Fictional.
+- Notes: Fictional character. borrowed from various local narratives about shaktar and Dhana nanda.

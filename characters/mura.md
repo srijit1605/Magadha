@@ -9,3 +9,5 @@
 ## Open questions
 - Extent of her intentional political agency vs enforced adaptation.
 
+## Historicity
+- Type: Semi-historical.

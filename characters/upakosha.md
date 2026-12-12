@@ -10,3 +10,6 @@
 ## Open questions
 - Whether her prior legal intelligence gets expanded in scene-level drafts.
 
+## Historicity
+- Type: Fictional.
+- Notes: Fictional character, borrowed from Kathasaritsagar.

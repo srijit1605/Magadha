@@ -9,3 +9,6 @@
 ## Open questions
 - Keep chapter-level fate details in sync with Book II working outline revisions.
 
+## Historicity
+- Type: Fictional.
+- Notes: Fictional character, borrowed from Mudrarakshash.

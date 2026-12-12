@@ -10,3 +10,5 @@
 ## Open questions
 - Whether artistic growth and ethical decline diverge further in Book II.
 
+## Historicity
+- Type: Semi-historical.

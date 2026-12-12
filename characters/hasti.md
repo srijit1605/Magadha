@@ -9,3 +9,5 @@
 ## Open questions
 - Longer-term relation with Magadha after Book I.
 
+## Historicity
+- Type: Historical.

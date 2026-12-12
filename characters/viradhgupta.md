@@ -10,3 +10,6 @@
 ## Open questions
 - Independent network reach beyond Rakshasa directives.
 
+## Historicity
+- Type: Fictional.
+- Notes: Fictional character, borrowed from Mudrarakshash.

@@ -10,3 +10,5 @@
 ## Open questions
 - Book II handling of vulnerability arc under collapsing Nanda security.
 
+## Historicity
+- Type: Semi-historical.

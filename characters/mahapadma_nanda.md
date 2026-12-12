@@ -10,3 +10,5 @@
 ## Open questions
 - Final calibrated portrayal of his justice legacy vs caste-political accusations.
 
+## Historicity
+- Type: Historical.

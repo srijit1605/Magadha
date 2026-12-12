@@ -10,3 +10,6 @@
 ## Open questions
 - Long-term survivability and political integration after violence arc.
 
+## Historicity
+- Type: Fictional.
+- Notes: Fictional character invented for the duology.

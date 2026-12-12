@@ -10,3 +10,5 @@
 ## Open questions
 - Final synthesis of “Puru” vs “Parvataka” naming in scene voice.
 
+## Historicity
+- Type: Historical.

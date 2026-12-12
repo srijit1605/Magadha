@@ -11,3 +11,6 @@
 ## Open questions
 - Whether humiliation leads to reform or deeper instability.
 
+## Historicity
+- Type: Fictional.
+- Notes: Fictional character, borrowed from Kathasaritsagar.

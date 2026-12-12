@@ -10,3 +10,5 @@
 ## Open questions
 - Precise command chain relationship with Kaivarta and Rashtrapala.
 
+## Historicity
+- Type: Historical.

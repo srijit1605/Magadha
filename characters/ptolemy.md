@@ -5,3 +5,6 @@
 ## Open questions
 - Introduce only if western observer frame is canonized.
 
+## Historicity
+- Type: Historical.
+- Notes: Alexander's general. Killed Janushyar.

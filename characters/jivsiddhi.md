@@ -9,3 +9,6 @@
 ## Open questions
 - Exact operational rank within Chanakya’s network hierarchy.
 
+## Historicity
+- Type: Fictional.
+- Notes: Fictional character, borrowed from Mudrarakshash.
