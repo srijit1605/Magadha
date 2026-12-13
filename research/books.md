@@ -1,5 +1,7 @@
 kathasaritsagar - Somdev Bhatt
 mudrarakshash - Vishakhdatta
+mudrarakshashpurvapithika - ananta
+avantisundarikathasara - dandin
 
 matsya puran
 vishnu puran 
