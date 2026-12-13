@@ -56,13 +56,7 @@ Chandragupta passes every test. He is ready. Or so Chanakya thinks.
 Chapter 3: The Insult
 Setting: Patliputra, October 326 BCE. The death anniversary of Mahapadma Nanda.
 
-Chanakya arrives in Patliputra. He is not there to pay respects. He is there to provoke.
-
-He enters the court. He is brilliant, arrogant, uncompromising. He speaks truth to power—or what he believes is truth. He insults Dhana Nanda, or Dhana Nanda insults him. The accounts vary.
-
-The Humiliation: Chanakya is publicly humiliated. He is thrown out of the court. He is mocked by the courtiers. He is made to look like a fool.
-
-The Vow: Chanakya does not forget. He does not forgive. He vows to destroy Dhana Nanda and the entire Nanda dynasty.
+During the ceremony commemorating Mahapadma Nanda's death, Shaktar invites Chanakya to preside over the religious proceedings as the principal Brahmin receiving the royal offerings. Knowing that Rakshasa intends to bring Subandhu for the same honour, Shaktar deliberately withdraws from the ceremony, leaving the arrangement open to confrontation. When Rakshasa arrives with Subandhu, he is displeased to find Chanakya occupying the honoured seat. He approaches Dhana Nanda and questions the propriety of giving such an important position to a Brahmin whose appearance, in his view, is unbecoming of the occasion. Upon learning that Shaktar was responsible for the invitation, Dhana enters the yajña-kṣetra, approaches Chanakya and, in front of the assembled court and priests, grabs him by his topknot and pulls him from his seat. Chanakya's hair comes undone. Humiliated before the gathering, he rises and takes a terrible vow: he will not tie his topknot again until he has brought about the complete destruction of the Nanda dynasty.
 
 Chapter 4: The Revelation
 Setting: A secret meeting place.
