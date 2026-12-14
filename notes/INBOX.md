@@ -16,3 +16,5 @@ Sambhutavijaya says just because they use some common terminology doesn't make t
 Vararuchi intervenes and then he has a conversation with the old monk and finally convinces him saying it's his dharma to do so.
 
 4. Consider between replacing Rakshash with Kalpaka and Subandhu and making Rakshash's real name Subuddhisharma nicknamed Rakshash for his fighting prowess.
+
+5. When Chandragupta goes to meet Alexander and asks for his help against the Nandas, a local king named Bhagala (Phegelas in latin) tells him that Nandas have 200,000 infantry, 80,000 cavalry, 8,000 chariots, and 6,000 war elephants. Alexander looks at Puru in disbelief but Puru confirms the vast size of the army.
