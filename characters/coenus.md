@@ -1,0 +1,1 @@
+alexander's general. Parmenion's son in law. Convinces Alexander to return home. But dies before they finally leave.

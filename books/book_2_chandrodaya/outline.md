@@ -122,7 +122,7 @@ Setting: The northwest frontier.
 
 Chandragupta flees to the northwest. He goes to meet Alexander at Boukephala, by the river Hydaspes. He seeks help against the Nandas.
 
-When Chandragupta goes to meet Alexander and asks for his help against the Nandas, a local king named Bhagala (Phegelas in latin) tells him that Nandas have 200,000 infantry, 80,000 cavalry, 8,000 chariots, and 6,000 war elephants. Alexander looks at Puru in disbelief but Puru confirms the vast size of the army. At this point Ptolemy tells Alexander that it will not be wise to launch a campaign against such an enemy, to which Alexander becomes furious asking didn't he overcome unbelievable odds before? To which Ptolemy says that unlike back then the morale of the army is down, they hate this place infested with diseases and the food is inedible. Most of them only want to return home and reunite with their families. Launching a new campaign now that will take them further away from home may even result in mutiny. Chandragupta tries to convince Alexander saying that the people hated the Nandas if Alexander attacked the general populace will rise up against the oppression of the Nandas and the campaign is likely to be over in days. Alexander asks if these general populace support Chandragupta. Chandragupta says that they do. Alexander says that he wants to put that to test. He wants to check how many come looking for him if he doesn't return and offers Chandragupta to stay in his court till then. Chandragupta refuses and wants to leave but Alexander says that he wasn't offering Chandragupta an option and asks his guards to capture Chandragupta. But at night Chandragupta escapes with help from Puru (Parvatak).
+When Chandragupta goes to meet Alexander and asks for his help against the Nandas, a local king named Bhagala (Phegelas in latin) tells him that Nandas have 200,000 infantry, 80,000 cavalry, 8,000 chariots, and 6,000 war elephants. Alexander looks at Puru in disbelief but Puru confirms the vast size of the army. At this point Ptolemy tells Alexander that it will not be wise to launch a campaign against such an enemy, to which Alexander becomes furious asking didn't he overcome unbelievable odds before? To which Coenus (Parmenion's son in law) says that unlike back then the morale of the army is down, they hate this place infested with diseases and the food is inedible. Most of them only want to return home and reunite with their families. Launching a new campaign now that will take them further away from home may even result in mutiny. Chandragupta tries to convince Alexander saying that the people hated the Nandas if Alexander attacked the general populace will rise up against the oppression of the Nandas and the campaign is likely to be over in days. Alexander asks if these general populace support Chandragupta. Chandragupta says that they do. Alexander says that he wants to put that to test. He wants to check how many come looking for him if he doesn't return and offers Chandragupta to stay in his court till then. Chandragupta refuses and wants to leave but Alexander says that he wasn't offering Chandragupta an option and asks his guards to capture Chandragupta. But at night Chandragupta escapes with help from Puru (Parvatak).
 
 The Alliance: Puru is a king without a kingdom. He was defeated by Alexander. He was reinstated as a vassal. He is humiliated. He's angry with the Nandas who took over the Trigarta confederacy leaving him without allies. And these people are laughing at him now in their rock castle in susharmanpur, in their glorious palace in Patliputra. He is looking for a way to redeem himself.
 
@@ -328,29 +328,9 @@ Chapter 23: The Coronation
 Setting: Patliputra.
 
 Chandragupta Maurya is crowned king of Magadh. The moon rises over the city.
+Sugrib returns to his duties. He is appointed a general of his own garrison. He tells no one what he learned in the Vindhyas.
 
-Chapter 24: The Astronomer in the Vindhyas
-Setting: Somewhere in the Vindhyas.
+Epilogue: Few years later Rakshash visits Rajgriha to meet with Sthulabhadra in his Monastery with an invitation for him from the king himself. As he is leaving after meeting with sthulabhdra the monastery he hears some young monks are telling their juniors some story about one varichi who was a minister in the nanda king's court who conspired against shaktar and sent him to jail to die. rakshash stops for a moment then leaves shaking his head, smiling.
 
-An old Brahmin walks south, toward Agastya's Āśrama. He carries nothing but his notes on the phases of the moon.
-
-He does not look back.
-
-Epilogue: The Ring is Finally Loose
-Setting: Unknown.
-
-Sugrib returns to his duties. He tells no one what he learned in the Vindhyas.
-
-Byadi, if he is still alive, continues his journey toward Gandhar—seeking something that really matters.
-
-Rāṣṭrapāla, if he survived, is never found.
-
-Vararuchi, if he is still alive, is studying the moon in a forest in the south.
-
-The ring is finally loose.
-
-Epilogue 2: Few years later Rakshash visits Rajgriha to meet with Sthulabhadra in his Monastery with an invitation for him from the king himself. As he is leaving after meeting with sthulabhdra the monastery he hears some young monks are telling their juniors some story about one varichi who was a minister in the nanda king's court who conspired against shaktar and sent him to jail to die. rakshash stops for a moment then leaves shaking his head, smiling.
-
-
-The evening star has truly faded. The moon has risen.
+The evening star has truly faded. The moon has risen high up in the sky.
 The story of Magadh continues.
