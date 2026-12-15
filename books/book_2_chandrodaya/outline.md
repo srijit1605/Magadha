@@ -258,9 +258,7 @@ He agrees. Not because he believes in the dynasty. Not because he believes in du
 Chapter 18: The Northwestern Campaigns
 Setting: The northwest frontier.
 
-325 BCE: Chandragupta visits Alexander at Boukephala. Alexander tries to capture him. He escapes. Meets Parvatak.
-
-324 BCE: Alexander returns to Babylon.
+324 BCE: Alexander leaves India.
 
 323 BCE: Alexander dies. Chaos in the northwest.
 
