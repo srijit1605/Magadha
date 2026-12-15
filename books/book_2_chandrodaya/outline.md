@@ -122,15 +122,11 @@ Setting: The northwest frontier.
 
 Chandragupta flees to the northwest. He goes to meet Alexander at Boukephala, by the river Hydaspes. He seeks help against the Nandas.
 
-The Meeting: Alexander is curious. He has heard of the Nandas—their wealth, their armies, their elephants. He is interested.
+When Chandragupta goes to meet Alexander and asks for his help against the Nandas, a local king named Bhagala (Phegelas in latin) tells him that Nandas have 200,000 infantry, 80,000 cavalry, 8,000 chariots, and 6,000 war elephants. Alexander looks at Puru in disbelief but Puru confirms the vast size of the army. At this point Ptolemy tells Alexander that it will not be wise to launch a campaign against such an enemy, to which Alexander becomes furious asking didn't he overcome unbelievable odds before? To which Ptolemy says that unlike back then the morale of the army is down, they hate this place infested with diseases and the food is inedible. Most of them only want to return home and reunite with their families. Launching a new campaign now that will take them further away from home may even result in mutiny. Chandragupta tries to convince Alexander saying that the people hated the Nandas if Alexander attacked the general populace will rise up against the oppression of the Nandas and the campaign is likely to be over in days. Alexander asks if these general populace support Chandragupta. Chandragupta says that they do. Alexander says that he wants to put that to test. He wants to check how many come looking for him if he doesn't return and offers Chandragupta to stay in his court till then. Chandragupta refuses and wants to leave but Alexander says that he wasn't offering Chandragupta an option and asks his guards to capture Chandragupta. But at night Chandragupta escapes with help from Puru (Parvatak).
 
-But he is also suspicious. Chandragupta is a fugitive. He is not a king. He is not a reliable ally.
+The Alliance: Puru is a king without a kingdom. He was defeated by Alexander. He was reinstated as a vassal. He is humiliated. He's angry with the Nandas who took over the Trigarta confederacy leaving him without allies. And these people are laughing at him now in their rock castle in susharmanpur, in their glorious palace in Patliputra. He is looking for a way to redeem himself.
 
-Alexander tries to capture him. Chandragupta escapes. He meets Puru (Parvatak) there.
-
-The Alliance: Puru is a king without a kingdom. He was defeated by Alexander. He was reinstated as a vassal. He is humiliated. He is looking for a way to redeem himself.
-
-Chandragupta offers him that way. Together, they can overthrow the Nandas. Together, they can build something new.
+Chandragupta offers him that way. Together, they can overthrow the Nandas. Together, they can build something new. And he can have half of the empire once they take it from the Nandas. He can have the Zawar mines and mint his own money and strengthen his own army.
 
 Puru agrees.
 
@@ -333,8 +329,6 @@ Setting: Patliputra.
 
 Chandragupta Maurya is crowned king of Magadh. The moon rises over the city.
 
-The evening star has faded. The moon has risen. The story of Magadh continues.
-
 Chapter 24: The Astronomer in the Vindhyas
 Setting: Somewhere in the Vindhyas.
 
@@ -355,8 +349,8 @@ Vararuchi, if he is still alive, is studying the moon in a forest in the south.
 
 The ring is finally loose.
 
-The moon rises.
+Epilogue 2: Few years later Rakshash visits Rajgriha to meet with Sthulabhadra in his Monastery with an invitation for him from the king himself. As he is leaving after meeting with sthulabhdra the monastery he hears some young monks are telling their juniors some story about one varichi who was a minister in the nanda king's court who conspired against shaktar and sent him to jail to die. rakshash stops for a moment then leaves shaking his head, smiling.
 
+
+The evening star has truly faded. The moon has risen.
 The story of Magadh continues.
-
-
