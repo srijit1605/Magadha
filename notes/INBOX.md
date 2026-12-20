@@ -16,3 +16,5 @@ Vararuchi intervenes and then he has a conversation with the old monk and finall
 3. Consider between replacing Rakshash with Kalpaka and Subandhu and making Rakshash's real name Subuddhisharma nicknamed Rakshash for his fighting prowess.
 
 4. Asandros was Parmenion's brother and Alexander's general. would we need him?
+
+5. When Mahapadma Nanda dies Rastrapala is in Ujjain. only Govisanaka (current ruler of Ayodhya), and Panduka and Pandugati (both travelling with the king) are present... 
