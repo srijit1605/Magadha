@@ -18,3 +18,5 @@ Vararuchi intervenes and then he has a conversation with the old monk and finall
 4. Asandros was Parmenion's brother and Alexander's general. would we need him?
 
 5. When Mahapadma Nanda dies Rastrapala is in Ujjain. only Govisanaka (current ruler of Ayodhya), and Panduka and Pandugati (both travelling with the king) are present... 
+
+6. Post coronation Rakshash keeps insisting Dhana to return to Patliputra. Vararuchi and Byadi is then asked to stay back a few days and travel to Patliputra alongwith the king's convoy. 
